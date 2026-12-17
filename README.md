@@ -1,15 +1,25 @@
 # Модуль 3. Практические задания 1–8
 
-[Скачать проект с Gradle Wrapper и тестами](android-module-3.zip) · [Читать исходный код и тесты](Sources.md)
-
-Распакуйте архив перед открытием проекта.
-
-
 Учебное приложение на Kotlin и Jetpack Compose. На главном экране откройте задачу или переключите её флажок. На широком экране справа появится панель подробностей. Кнопка «Другие задания» открывает счётчик, справку и каталог «Маршруты».
+
+## Исходный код и тесты
+
+| Задание | Что открыть |
+| --- | --- |
+| 1. Список маршрутов | [Карточки и LazyColumn](app/src/main/java/com/example/todolist/presentation/ui/screen/Exercises.kt) |
+| 2. Оформление | [Цвета, шрифты и формы](app/src/main/java/com/example/todolist/ui/theme) |
+| 3. Жизненный цикл | [MainActivity.kt](app/src/main/java/com/example/todolist/MainActivity.kt) |
+| 4. Счётчик | [CounterViewModel.kt](app/src/main/java/com/example/todolist/presentation/viewmodel/CounterViewModel.kt) |
+| 5. Навигация | [ModuleNav.kt](app/src/main/java/com/example/todolist/navigation/ModuleNav.kt) |
+| 6. Адаптивный интерфейс | [TodoScreens.kt](app/src/main/java/com/example/todolist/presentation/ui/screen/TodoScreens.kt) |
+| 7. Список дел | [Данные](app/src/main/java/com/example/todolist/data), [бизнес-логика](app/src/main/java/com/example/todolist/domain), [интерфейс](app/src/main/java/com/example/todolist/presentation) и [todos.json](app/src/main/assets/todos.json) |
+| 8. Тестирование | [Модульные тесты](app/src/test/java/com/example/todolist/TodoUseCaseTest.kt) и [тесты интерфейса](app/src/test/java/com/example/todolist/TodoUiTest.kt) |
+
+[Архив проекта](android-module-3.zip) · [Весь код на одной странице](Sources.md)
 
 ## Запуск
 
-Откройте в Android Studio каталог с settings.gradle. Нужны JDK 17, Android SDK Platform 35 и Build Tools 34.0.0. Дождитесь синхронизации Gradle, выберите устройство с API 24 или выше и запустите app.
+Клонируйте репозиторий или распакуйте архив проекта. В Android Studio откройте папку, в которой находится `settings.gradle`. Нужны JDK 17, Android SDK Platform 35 и Build Tools 34.0.0. Дождитесь синхронизации Gradle, выберите устройство с API 24 или выше и запустите app.
 
 В PowerShell из корня проекта выполните `.\gradlew.bat assembleDebug testDebugUnitTest`. При первом запуске нужен интернет для загрузки зависимостей. APK появится в app/build/outputs/apk/debug, результаты JUnit в app/build/reports/tests/testDebugUnitTest/index.html, снимки экранов в app/build/screens.
 

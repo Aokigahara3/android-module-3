@@ -1,0 +1,66 @@
+package com.example.todolist.ui.theme
+
+import androidx.compose.material3.*
+import androidx.compose.ui.graphics.Color
+
+// Material Color Utilities, seed #176957
+val lightPalette = lightColorScheme(
+    primary = Color(0xFF006b58),
+    onPrimary = Color(0xFFffffff),
+    primaryContainer = Color(0xFF7cf8d7),
+    onPrimaryContainer = Color(0xFF002019),
+    secondary = Color(0xFF4b635b),
+    onSecondary = Color(0xFFffffff),
+    secondaryContainer = Color(0xFFcde9de),
+    onSecondaryContainer = Color(0xFF072019),
+    tertiary = Color(0xFF416277),
+    onTertiary = Color(0xFFffffff),
+    tertiaryContainer = Color(0xFFc5e7ff),
+    onTertiaryContainer = Color(0xFF001e2d),
+    error = Color(0xFFba1a1a),
+    onError = Color(0xFFffffff),
+    errorContainer = Color(0xFFffdad6),
+    onErrorContainer = Color(0xFF410002),
+    background = Color(0xFFfbfdfa),
+    onBackground = Color(0xFF191c1b),
+    surface = Color(0xFFfbfdfa),
+    onSurface = Color(0xFF191c1b),
+    surfaceVariant = Color(0xFFdbe5e0),
+    onSurfaceVariant = Color(0xFF3f4945),
+    outline = Color(0xFF6f7975),
+    outlineVariant = Color(0xFFbfc9c4),
+    scrim = Color(0xFF000000),
+    inverseSurface = Color(0xFF2e312f),
+    inverseOnSurface = Color(0xFFeff1ee),
+    inversePrimary = Color(0xFF5ddbbc)
+)
+val darkPalette = darkColorScheme(
+    primary = Color(0xFF5ddbbc),
+    onPrimary = Color(0xFF00382c),
+    primaryContainer = Color(0xFF005141),
+    onPrimaryContainer = Color(0xFF7cf8d7),
+    secondary = Color(0xFFb2ccc2),
+    onSecondary = Color(0xFF1d352e),
+    secondaryContainer = Color(0xFF344c44),
+    onSecondaryContainer = Color(0xFFcde9de),
+    tertiary = Color(0xFFa9cbe3),
+    onTertiary = Color(0xFF0f3447),
+    tertiaryContainer = Color(0xFF294a5e),
+    onTertiaryContainer = Color(0xFFc5e7ff),
+    error = Color(0xFFffb4ab),
+    onError = Color(0xFF690005),
+    errorContainer = Color(0xFF93000a),
+    onErrorContainer = Color(0xFFffb4ab),
+    background = Color(0xFF191c1b),
+    onBackground = Color(0xFFe1e3e0),
+    surface = Color(0xFF191c1b),
+    onSurface = Color(0xFFe1e3e0),
+    surfaceVariant = Color(0xFF3f4945),
+    onSurfaceVariant = Color(0xFFbfc9c4),
+    outline = Color(0xFF89938e),
+    outlineVariant = Color(0xFF3f4945),
+    scrim = Color(0xFF000000),
+    inverseSurface = Color(0xFFe1e3e0),
+    inverseOnSurface = Color(0xFF2e312f),
+    inversePrimary = Color(0xFF006b58)
+)
